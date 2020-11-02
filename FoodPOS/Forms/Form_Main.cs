@@ -17,5 +17,39 @@ namespace FoodPOS.Forms
         {
             InitializeComponent();
         }
+
+        private void tileItem4_ItemClick(object sender, TileItemEventArgs e)
+        {
+            try
+            {
+                using (Form_Dashboard frm = new Form_Dashboard())
+                {
+                    frm.ShowDialog();
+                }
+            }
+            catch { }
+        }
+
+        private void tileItem5_ItemClick(object sender, TileItemEventArgs e)
+        {
+            try
+            {
+                using (Form_OrderList frm = new Form_OrderList())
+                {
+                    frm.ShowDialog();
+                }
+            }
+            catch { }
+        }
+
+        private void tileItem6_ItemClick(object sender, TileItemEventArgs e)
+        {
+            try
+            {
+                Form_Configuration frm = new Form_Configuration();
+                frm.Show();
+            }
+            catch { }
+        }
     }
 }

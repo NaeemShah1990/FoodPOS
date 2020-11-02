@@ -35,10 +35,6 @@
             DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions windowsUIButtonImageOptions2 = new DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions();
             DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions windowsUIButtonImageOptions3 = new DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions();
             DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions windowsUIButtonImageOptions4 = new DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions();
-            this.panelControl1 = new DevExpress.XtraEditors.PanelControl();
-            this.labelControl2 = new DevExpress.XtraEditors.LabelControl();
-            this.labelControl1 = new DevExpress.XtraEditors.LabelControl();
-            this.svgImageBox1 = new DevExpress.XtraEditors.SvgImageBox();
             this.panelControl3 = new DevExpress.XtraEditors.PanelControl();
             this.labelControl5 = new DevExpress.XtraEditors.LabelControl();
             this.labelControl4 = new DevExpress.XtraEditors.LabelControl();
@@ -60,9 +56,6 @@
             this.lblDateTime = new DevExpress.XtraEditors.LabelControl();
             this.panelControl2 = new DevExpress.XtraEditors.PanelControl();
             this.windowsUIButtonPanel1 = new DevExpress.XtraBars.Docking2010.WindowsUIButtonPanel();
-            ((System.ComponentModel.ISupportInitialize)(this.panelControl1)).BeginInit();
-            this.panelControl1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.panelControl3)).BeginInit();
             this.panelControl3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.svgImageBox2)).BeginInit();
@@ -75,68 +68,6 @@
             // 
             splashScreenManager1.ClosingDelay = 500;
             // 
-            // panelControl1
-            // 
-            this.panelControl1.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
-            this.panelControl1.Controls.Add(this.labelControl2);
-            this.panelControl1.Controls.Add(this.labelControl1);
-            this.panelControl1.Controls.Add(this.svgImageBox1);
-            this.panelControl1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelControl1.Location = new System.Drawing.Point(0, 0);
-            this.panelControl1.Name = "panelControl1";
-            this.panelControl1.Size = new System.Drawing.Size(1013, 40);
-            this.panelControl1.TabIndex = 0;
-            // 
-            // labelControl2
-            // 
-            this.labelControl2.Appearance.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelControl2.Appearance.ForeColor = System.Drawing.Color.Silver;
-            this.labelControl2.Appearance.Options.UseFont = true;
-            this.labelControl2.Appearance.Options.UseForeColor = true;
-            this.labelControl2.Appearance.Options.UseTextOptions = true;
-            this.labelControl2.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
-            this.labelControl2.AppearanceDisabled.Options.UseTextOptions = true;
-            this.labelControl2.AppearanceDisabled.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
-            this.labelControl2.AppearanceHovered.BackColor = System.Drawing.Color.Red;
-            this.labelControl2.AppearanceHovered.ForeColor = System.Drawing.Color.White;
-            this.labelControl2.AppearanceHovered.Options.UseBackColor = true;
-            this.labelControl2.AppearanceHovered.Options.UseForeColor = true;
-            this.labelControl2.AppearanceHovered.Options.UseTextOptions = true;
-            this.labelControl2.AppearanceHovered.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
-            this.labelControl2.AppearancePressed.BackColor = System.Drawing.Color.Red;
-            this.labelControl2.AppearancePressed.ForeColor = System.Drawing.Color.White;
-            this.labelControl2.AppearancePressed.Options.UseBackColor = true;
-            this.labelControl2.AppearancePressed.Options.UseForeColor = true;
-            this.labelControl2.AppearancePressed.Options.UseTextOptions = true;
-            this.labelControl2.AppearancePressed.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
-            this.labelControl2.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
-            this.labelControl2.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
-            this.labelControl2.Dock = System.Windows.Forms.DockStyle.Right;
-            this.labelControl2.Location = new System.Drawing.Point(953, 0);
-            this.labelControl2.Name = "labelControl2";
-            this.labelControl2.Size = new System.Drawing.Size(60, 40);
-            this.labelControl2.TabIndex = 1;
-            this.labelControl2.Text = "X";
-            this.labelControl2.Click += new System.EventHandler(this.labelControl2_Click);
-            // 
-            // labelControl1
-            // 
-            this.labelControl1.Location = new System.Drawing.Point(56, 10);
-            this.labelControl1.Name = "labelControl1";
-            this.labelControl1.Size = new System.Drawing.Size(39, 21);
-            this.labelControl1.TabIndex = 1;
-            this.labelControl1.Text = "Login";
-            // 
-            // svgImageBox1
-            // 
-            this.svgImageBox1.Location = new System.Drawing.Point(-1, 4);
-            this.svgImageBox1.Name = "svgImageBox1";
-            this.svgImageBox1.Size = new System.Drawing.Size(52, 33);
-            this.svgImageBox1.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageBox1.SvgImage")));
-            this.svgImageBox1.TabIndex = 1;
-            this.svgImageBox1.Text = "svgImageBox1";
-            this.svgImageBox1.Click += new System.EventHandler(this.svgImageBox1_Click);
-            // 
             // panelControl3
             // 
             this.panelControl3.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
@@ -145,9 +76,9 @@
             this.panelControl3.Controls.Add(this.labelControl3);
             this.panelControl3.Controls.Add(this.svgImageBox2);
             this.panelControl3.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelControl3.Location = new System.Drawing.Point(0, 40);
+            this.panelControl3.Location = new System.Drawing.Point(0, 0);
             this.panelControl3.Name = "panelControl3";
-            this.panelControl3.Size = new System.Drawing.Size(630, 684);
+            this.panelControl3.Size = new System.Drawing.Size(630, 724);
             this.panelControl3.TabIndex = 2;
             // 
             // labelControl5
@@ -320,7 +251,7 @@
             this.buttonEdit1.Properties.ContextImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("buttonEdit1.Properties.ContextImageOptions.SvgImage")));
             this.buttonEdit1.Properties.NullValuePrompt = "Enter Password";
             this.buttonEdit1.Properties.UseSystemPasswordChar = true;
-            this.buttonEdit1.Size = new System.Drawing.Size(225, 48);
+            this.buttonEdit1.Size = new System.Drawing.Size(225, 50);
             this.buttonEdit1.TabIndex = 2;
             // 
             // lblDateTime
@@ -328,7 +259,7 @@
             this.lblDateTime.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.lblDateTime.Appearance.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblDateTime.Appearance.Options.UseFont = true;
-            this.lblDateTime.Location = new System.Drawing.Point(157, 658);
+            this.lblDateTime.Location = new System.Drawing.Point(157, 698);
             this.lblDateTime.Name = "lblDateTime";
             this.lblDateTime.Size = new System.Drawing.Size(70, 21);
             this.lblDateTime.TabIndex = 4;
@@ -352,9 +283,9 @@
             this.panelControl2.Controls.Add(this.simpleButton2);
             this.panelControl2.Controls.Add(this.simpleButton1);
             this.panelControl2.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panelControl2.Location = new System.Drawing.Point(630, 40);
+            this.panelControl2.Location = new System.Drawing.Point(630, 0);
             this.panelControl2.Name = "panelControl2";
-            this.panelControl2.Size = new System.Drawing.Size(383, 684);
+            this.panelControl2.Size = new System.Drawing.Size(383, 724);
             this.panelControl2.TabIndex = 1;
             // 
             // windowsUIButtonPanel1
@@ -380,7 +311,7 @@
             new DevExpress.XtraBars.Docking2010.WindowsUIButton("Add Float", true, windowsUIButtonImageOptions3, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, true, null, true, false, true, "Float", -1, false),
             new DevExpress.XtraBars.Docking2010.WindowsUIButton("DB Connection", true, windowsUIButtonImageOptions4, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, true, null, true, false, true, "DB", -1, false)});
             this.windowsUIButtonPanel1.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.windowsUIButtonPanel1.Location = new System.Drawing.Point(0, 606);
+            this.windowsUIButtonPanel1.Location = new System.Drawing.Point(0, 646);
             this.windowsUIButtonPanel1.Name = "windowsUIButtonPanel1";
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(383, 78);
             this.windowsUIButtonPanel1.TabIndex = 20;
@@ -394,9 +325,7 @@
             this.ClientSize = new System.Drawing.Size(1013, 724);
             this.Controls.Add(this.panelControl3);
             this.Controls.Add(this.panelControl2);
-            this.Controls.Add(this.panelControl1);
             this.DoubleBuffered = true;
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.IconOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("Form_Login.IconOptions.SvgImage")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
@@ -404,10 +333,6 @@
             this.Text = "Login";
             this.TopMost = true;
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-            ((System.ComponentModel.ISupportInitialize)(this.panelControl1)).EndInit();
-            this.panelControl1.ResumeLayout(false);
-            this.panelControl1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.panelControl3)).EndInit();
             this.panelControl3.ResumeLayout(false);
             this.panelControl3.PerformLayout();
@@ -421,11 +346,6 @@
         }
 
         #endregion
-
-        private DevExpress.XtraEditors.PanelControl panelControl1;
-        private DevExpress.XtraEditors.SvgImageBox svgImageBox1;
-        private DevExpress.XtraEditors.LabelControl labelControl2;
-        private DevExpress.XtraEditors.LabelControl labelControl1;
         private DevExpress.XtraEditors.PanelControl panelControl3;
         private DevExpress.XtraEditors.LabelControl labelControl3;
         private DevExpress.XtraEditors.SvgImageBox svgImageBox2;
