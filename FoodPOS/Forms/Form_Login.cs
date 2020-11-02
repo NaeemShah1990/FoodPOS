@@ -1,19 +1,18 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Text;
-using System.Linq;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using DevExpress.XtraEditors;
+﻿using DevExpress.XtraEditors;
+using System;
 using System.Threading;
 
 namespace FoodPOS.Forms
 {
     public partial class Form_Login : DevExpress.XtraEditors.XtraForm
     {
+        protected override FormShowMode ShowMode
+        {
+            get
+            {
+                return FormShowMode.AfterInitialization;
+            }
+        }
         public Form_Login()
         {
             InitializeComponent();

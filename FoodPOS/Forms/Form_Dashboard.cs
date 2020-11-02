@@ -15,10 +15,16 @@ namespace FoodPOS.Forms
 {
     public partial class Form_Dashboard : DevExpress.XtraEditors.XtraForm
     {
+        protected override FormShowMode ShowMode
+        {
+            get
+            {
+                return FormShowMode.AfterInitialization;
+            }
+        }
         public Form_Dashboard()
         {
             InitializeComponent();
-            Thread.Sleep(1000);
         }
 
         private void labelControl2_Click(object sender, EventArgs e)

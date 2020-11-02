@@ -13,6 +13,13 @@ namespace FoodPOS.Forms
 {
     public partial class Form_Main : DevExpress.XtraEditors.XtraForm
     {
+        protected override FormShowMode ShowMode
+        {
+            get
+            {
+                return FormShowMode.AfterInitialization;
+            }
+        }
         public Form_Main()
         {
             InitializeComponent();
@@ -22,10 +29,12 @@ namespace FoodPOS.Forms
         {
             try
             {
-                using (Form_Dashboard frm = new Form_Dashboard())
-                {
-                    frm.ShowDialog();
-                }
+                Form_Dashboard frm = new Form_Dashboard();
+                frm.Show();
+                //using (Form_Dashboard frm = new Form_Dashboard())
+                //{
+                //    frm.ShowDialog();
+                //}
             }
             catch { }
         }
@@ -50,6 +59,11 @@ namespace FoodPOS.Forms
                 frm.Show();
             }
             catch { }
+        }
+
+        private void tileItem3_ItemClick(object sender, TileItemEventArgs e)
+        {
+
         }
     }
 }
