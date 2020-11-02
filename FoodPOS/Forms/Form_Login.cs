@@ -40,7 +40,7 @@ namespace FoodPOS.Forms
         {
             try 
             {
-                using (Form_Dashboard frm = new Form_Dashboard()) 
+                using (Form_Main frm = new Form_Main()) 
                 {
                     this.Hide();
                     frm.ShowDialog();
