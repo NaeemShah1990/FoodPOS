@@ -75,14 +75,14 @@
             this.textEdit1.Name = "textEdit1";
             this.textEdit1.Properties.Mask.EditMask = "f0";
             this.textEdit1.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric;
-            this.textEdit1.Size = new System.Drawing.Size(103, 40);
+            this.textEdit1.Size = new System.Drawing.Size(103, 44);
             this.textEdit1.TabIndex = 1;
             // 
             // textEdit2
             // 
             this.textEdit2.Location = new System.Drawing.Point(292, 48);
             this.textEdit2.Name = "textEdit2";
-            this.textEdit2.Size = new System.Drawing.Size(148, 40);
+            this.textEdit2.Size = new System.Drawing.Size(148, 44);
             this.textEdit2.TabIndex = 3;
             // 
             // labelControl2
@@ -99,7 +99,7 @@
             this.textEdit3.Name = "textEdit3";
             this.textEdit3.Properties.Mask.EditMask = "c";
             this.textEdit3.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric;
-            this.textEdit3.Size = new System.Drawing.Size(121, 40);
+            this.textEdit3.Size = new System.Drawing.Size(121, 44);
             this.textEdit3.TabIndex = 5;
             // 
             // labelControl3
@@ -116,7 +116,7 @@
             this.textEdit4.Name = "textEdit4";
             this.textEdit4.Properties.Mask.EditMask = "f0";
             this.textEdit4.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric;
-            this.textEdit4.Size = new System.Drawing.Size(91, 40);
+            this.textEdit4.Size = new System.Drawing.Size(91, 44);
             this.textEdit4.TabIndex = 7;
             // 
             // labelControl4
@@ -131,7 +131,7 @@
             // 
             this.textEdit5.Location = new System.Drawing.Point(292, 2);
             this.textEdit5.Name = "textEdit5";
-            this.textEdit5.Size = new System.Drawing.Size(79, 40);
+            this.textEdit5.Size = new System.Drawing.Size(79, 44);
             this.textEdit5.TabIndex = 8;
             this.textEdit5.Visible = false;
             // 
@@ -139,7 +139,7 @@
             // 
             this.textEdit6.Location = new System.Drawing.Point(502, 5);
             this.textEdit6.Name = "textEdit6";
-            this.textEdit6.Size = new System.Drawing.Size(79, 40);
+            this.textEdit6.Size = new System.Drawing.Size(79, 44);
             this.textEdit6.TabIndex = 9;
             this.textEdit6.Visible = false;
             // 
@@ -206,7 +206,6 @@
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -233,7 +232,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(872, 70);
             this.windowsUIButtonPanel1.TabIndex = 62;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // Form_CheckTable
             // 

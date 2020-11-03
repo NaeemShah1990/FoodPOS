@@ -50,12 +50,11 @@
             this.lookUpEdit1.Name = "lookUpEdit1";
             this.lookUpEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.lookUpEdit1.Size = new System.Drawing.Size(316, 40);
+            this.lookUpEdit1.Size = new System.Drawing.Size(316, 44);
             this.lookUpEdit1.TabIndex = 1;
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -73,7 +72,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(428, 78);
             this.windowsUIButtonPanel1.TabIndex = 20;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // Form_JobStatus
             // 

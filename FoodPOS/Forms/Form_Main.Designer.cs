@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DevExpress.XtraSplashScreen.SplashScreenManager splashScreenManager1 = new DevExpress.XtraSplashScreen.SplashScreenManager(this, typeof(global::FoodPOS.Forms.Form_Loading), true, true, true);
+            DevExpress.XtraSplashScreen.SplashScreenManager splashScreenManager1 = new DevExpress.XtraSplashScreen.SplashScreenManager(this, typeof(global::FoodPOS.Forms.Form_Loading), true, true);
             DevExpress.XtraEditors.TileItemElement tileItemElement1 = new DevExpress.XtraEditors.TileItemElement();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form_Main));
             DevExpress.XtraEditors.TileItemElement tileItemElement2 = new DevExpress.XtraEditors.TileItemElement();
@@ -95,6 +95,7 @@
             // 
             // tileItem1
             // 
+            this.tileItem1.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem1.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem1.AppearanceItem.Normal.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tileItem1.AppearanceItem.Normal.Options.UseBackColor = true;
@@ -112,6 +113,7 @@
             // 
             // tileItem2
             // 
+            this.tileItem2.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem2.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem2.AppearanceItem.Normal.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tileItem2.AppearanceItem.Normal.Options.UseBackColor = true;
@@ -129,6 +131,7 @@
             // 
             // tileItem3
             // 
+            this.tileItem3.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem3.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem3.AppearanceItem.Normal.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tileItem3.AppearanceItem.Normal.Options.UseBackColor = true;
@@ -147,6 +150,7 @@
             // 
             // tileItem4
             // 
+            this.tileItem4.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem4.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem4.AppearanceItem.Normal.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tileItem4.AppearanceItem.Normal.Options.UseBackColor = true;
@@ -176,6 +180,7 @@
             // 
             // tileItem5
             // 
+            this.tileItem5.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem5.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem5.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement5.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
@@ -192,6 +197,7 @@
             // 
             // tileItem6
             // 
+            this.tileItem6.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem6.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem6.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement6.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
@@ -208,6 +214,7 @@
             // 
             // tileItem7
             // 
+            this.tileItem7.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem7.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem7.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement7.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
@@ -223,6 +230,7 @@
             // 
             // tileItem8
             // 
+            this.tileItem8.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem8.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem8.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement8.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
@@ -238,6 +246,7 @@
             // 
             // tileItem9
             // 
+            this.tileItem9.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem9.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem9.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement9.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
@@ -253,6 +262,7 @@
             // 
             // tileItem10
             // 
+            this.tileItem10.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem10.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem10.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement10.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
@@ -268,6 +278,7 @@
             // 
             // tileItem12
             // 
+            this.tileItem12.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
             this.tileItem12.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem12.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement11.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;

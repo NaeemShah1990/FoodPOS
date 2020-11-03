@@ -63,7 +63,7 @@
             this.comboBoxEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.comboBoxEdit1.Properties.NullValuePrompt = "Server Name";
-            this.comboBoxEdit1.Size = new System.Drawing.Size(290, 40);
+            this.comboBoxEdit1.Size = new System.Drawing.Size(290, 44);
             this.comboBoxEdit1.TabIndex = 1;
             // 
             // labelControl2
@@ -79,7 +79,7 @@
             this.textEdit1.Location = new System.Drawing.Point(127, 79);
             this.textEdit1.Name = "textEdit1";
             this.textEdit1.Properties.NullValuePrompt = "Enter Database Name";
-            this.textEdit1.Size = new System.Drawing.Size(290, 40);
+            this.textEdit1.Size = new System.Drawing.Size(290, 44);
             this.textEdit1.TabIndex = 3;
             // 
             // checkEdit1
@@ -99,7 +99,7 @@
             this.textEdit2.Location = new System.Drawing.Point(127, 169);
             this.textEdit2.Name = "textEdit2";
             this.textEdit2.Properties.NullValuePrompt = "Enter User Name";
-            this.textEdit2.Size = new System.Drawing.Size(290, 40);
+            this.textEdit2.Size = new System.Drawing.Size(290, 44);
             this.textEdit2.TabIndex = 40;
             // 
             // labelControl3
@@ -125,12 +125,11 @@
             this.textEdit3.Name = "textEdit3";
             this.textEdit3.Properties.NullValuePrompt = "Enter Password";
             this.textEdit3.Properties.UseSystemPasswordChar = true;
-            this.textEdit3.Size = new System.Drawing.Size(290, 40);
+            this.textEdit3.Size = new System.Drawing.Size(290, 44);
             this.textEdit3.TabIndex = 42;
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -151,7 +150,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(473, 78);
             this.windowsUIButtonPanel1.TabIndex = 43;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // Form_dbConnection
             // 

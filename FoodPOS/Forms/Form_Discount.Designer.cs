@@ -57,7 +57,7 @@
             this.buttonEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear)});
             this.buttonEdit1.Properties.NullValuePrompt = "Enter Discount";
-            this.buttonEdit1.Size = new System.Drawing.Size(225, 40);
+            this.buttonEdit1.Size = new System.Drawing.Size(225, 44);
             this.buttonEdit1.TabIndex = 36;
             // 
             // simpleButton10

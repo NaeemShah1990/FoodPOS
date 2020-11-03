@@ -57,7 +57,7 @@
             // 
             this.textEdit1.Location = new System.Drawing.Point(104, 101);
             this.textEdit1.Name = "textEdit1";
-            this.textEdit1.Size = new System.Drawing.Size(269, 40);
+            this.textEdit1.Size = new System.Drawing.Size(269, 44);
             this.textEdit1.TabIndex = 1;
             // 
             // memoEdit1
@@ -73,7 +73,7 @@
             this.lookUpEdit1.Name = "lookUpEdit1";
             this.lookUpEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.lookUpEdit1.Size = new System.Drawing.Size(269, 40);
+            this.lookUpEdit1.Size = new System.Drawing.Size(269, 44);
             this.lookUpEdit1.TabIndex = 3;
             // 
             // labelControl2
@@ -96,7 +96,7 @@
             // 
             this.textEdit2.Location = new System.Drawing.Point(104, 147);
             this.textEdit2.Name = "textEdit2";
-            this.textEdit2.Size = new System.Drawing.Size(269, 40);
+            this.textEdit2.Size = new System.Drawing.Size(269, 44);
             this.textEdit2.TabIndex = 5;
             // 
             // labelControl4
@@ -109,7 +109,6 @@
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -127,7 +126,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(409, 70);
             this.windowsUIButtonPanel1.TabIndex = 62;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // Config_Email
             // 

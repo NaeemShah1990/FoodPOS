@@ -71,7 +71,7 @@
             this.buttonEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search)});
             this.buttonEdit1.Properties.NullValuePrompt = "Search Product /Scan Product";
-            this.buttonEdit1.Size = new System.Drawing.Size(307, 40);
+            this.buttonEdit1.Size = new System.Drawing.Size(307, 44);
             this.buttonEdit1.TabIndex = 2;
             // 
             // textEdit4
@@ -79,7 +79,7 @@
             this.textEdit4.Location = new System.Drawing.Point(118, 211);
             this.textEdit4.Name = "textEdit4";
             this.textEdit4.Properties.NullValuePrompt = "Enter Name";
-            this.textEdit4.Size = new System.Drawing.Size(307, 40);
+            this.textEdit4.Size = new System.Drawing.Size(307, 44);
             this.textEdit4.TabIndex = 5;
             // 
             // textEdit6
@@ -87,7 +87,7 @@
             this.textEdit6.Location = new System.Drawing.Point(118, 303);
             this.textEdit6.Name = "textEdit6";
             this.textEdit6.Properties.NullValuePrompt = "Enter Location";
-            this.textEdit6.Size = new System.Drawing.Size(307, 40);
+            this.textEdit6.Size = new System.Drawing.Size(307, 44);
             this.textEdit6.TabIndex = 7;
             // 
             // labelControl2
@@ -146,7 +146,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.textEdit1.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.textEdit1.Properties.NullValuePrompt = "Enter Price";
-            this.textEdit1.Size = new System.Drawing.Size(201, 40);
+            this.textEdit1.Size = new System.Drawing.Size(201, 44);
             this.textEdit1.TabIndex = 1;
             // 
             // textEdit2
@@ -157,7 +157,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.textEdit2.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.textEdit2.Properties.NullValuePrompt = "Enter Re Seller Price";
-            this.textEdit2.Size = new System.Drawing.Size(201, 40);
+            this.textEdit2.Size = new System.Drawing.Size(201, 44);
             this.textEdit2.TabIndex = 3;
             // 
             // textEdit3
@@ -168,7 +168,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.textEdit3.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.textEdit3.Properties.NullValuePrompt = "Enter Tradder Price";
-            this.textEdit3.Size = new System.Drawing.Size(201, 40);
+            this.textEdit3.Size = new System.Drawing.Size(201, 44);
             this.textEdit3.TabIndex = 4;
             // 
             // textEdit5
@@ -179,12 +179,11 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.textEdit5.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.textEdit5.Properties.NullValuePrompt = "Enter Stock";
-            this.textEdit5.Size = new System.Drawing.Size(201, 40);
+            this.textEdit5.Size = new System.Drawing.Size(201, 44);
             this.textEdit5.TabIndex = 6;
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -202,7 +201,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(468, 78);
             this.windowsUIButtonPanel1.TabIndex = 20;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // Form_PriceChange
             // 

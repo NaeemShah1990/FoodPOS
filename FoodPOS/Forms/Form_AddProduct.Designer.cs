@@ -144,7 +144,7 @@
             this.buttonEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton()});
             this.buttonEdit1.Properties.NullValuePrompt = "Enter Barcode";
-            this.buttonEdit1.Size = new System.Drawing.Size(301, 40);
+            this.buttonEdit1.Size = new System.Drawing.Size(301, 44);
             this.buttonEdit1.TabIndex = 59;
             // 
             // memoEdit1
@@ -160,7 +160,7 @@
             this.textEdit1.Location = new System.Drawing.Point(532, 8);
             this.textEdit1.Name = "textEdit1";
             this.textEdit1.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit1.Size = new System.Drawing.Size(103, 40);
+            this.textEdit1.Size = new System.Drawing.Size(103, 44);
             this.textEdit1.TabIndex = 57;
             this.textEdit1.Visible = false;
             // 
@@ -179,7 +179,7 @@
             this.lookUpEdit1.Name = "lookUpEdit1";
             this.lookUpEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.lookUpEdit1.Size = new System.Drawing.Size(301, 40);
+            this.lookUpEdit1.Size = new System.Drawing.Size(301, 44);
             this.lookUpEdit1.TabIndex = 68;
             // 
             // labelControl7
@@ -195,7 +195,7 @@
             this.textEdit2.Location = new System.Drawing.Point(113, 100);
             this.textEdit2.Name = "textEdit2";
             this.textEdit2.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit2.Size = new System.Drawing.Size(301, 40);
+            this.textEdit2.Size = new System.Drawing.Size(301, 44);
             this.textEdit2.TabIndex = 70;
             // 
             // labelControl2
@@ -212,7 +212,7 @@
             this.lookUpEdit2.Name = "lookUpEdit2";
             this.lookUpEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.lookUpEdit2.Size = new System.Drawing.Size(301, 40);
+            this.lookUpEdit2.Size = new System.Drawing.Size(301, 44);
             this.lookUpEdit2.TabIndex = 72;
             // 
             // labelControl5
@@ -229,7 +229,7 @@
             this.lookUpEdit3.Name = "lookUpEdit3";
             this.lookUpEdit3.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.lookUpEdit3.Size = new System.Drawing.Size(301, 40);
+            this.lookUpEdit3.Size = new System.Drawing.Size(301, 44);
             this.lookUpEdit3.TabIndex = 74;
             // 
             // labelControl6
@@ -256,7 +256,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.textEdit3.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.textEdit3.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit3.Size = new System.Drawing.Size(114, 40);
+            this.textEdit3.Size = new System.Drawing.Size(114, 44);
             this.textEdit3.TabIndex = 76;
             // 
             // labelControl11
@@ -275,7 +275,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.calcEdit1.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.calcEdit1.Properties.NullValuePrompt = "Enter Phone No";
-            this.calcEdit1.Size = new System.Drawing.Size(114, 40);
+            this.calcEdit1.Size = new System.Drawing.Size(114, 44);
             this.calcEdit1.TabIndex = 78;
             // 
             // labelControl12
@@ -294,7 +294,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.calcEdit2.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.calcEdit2.Properties.NullValuePrompt = "Enter Phone No";
-            this.calcEdit2.Size = new System.Drawing.Size(114, 40);
+            this.calcEdit2.Size = new System.Drawing.Size(114, 44);
             this.calcEdit2.TabIndex = 80;
             // 
             // labelControl13
@@ -313,7 +313,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.calcEdit3.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.calcEdit3.Properties.NullValuePrompt = "Enter Phone No";
-            this.calcEdit3.Size = new System.Drawing.Size(114, 40);
+            this.calcEdit3.Size = new System.Drawing.Size(114, 44);
             this.calcEdit3.TabIndex = 82;
             // 
             // labelControl14
@@ -332,7 +332,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.calcEdit4.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.calcEdit4.Properties.NullValuePrompt = "Enter Phone No";
-            this.calcEdit4.Size = new System.Drawing.Size(114, 40);
+            this.calcEdit4.Size = new System.Drawing.Size(114, 44);
             this.calcEdit4.TabIndex = 86;
             // 
             // labelControl15
@@ -351,7 +351,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.calcEdit5.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.calcEdit5.Properties.NullValuePrompt = "Enter Phone No";
-            this.calcEdit5.Size = new System.Drawing.Size(114, 40);
+            this.calcEdit5.Size = new System.Drawing.Size(114, 44);
             this.calcEdit5.TabIndex = 84;
             // 
             // labelControl16
@@ -370,7 +370,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.calcEdit6.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.None;
             this.calcEdit6.Properties.NullValuePrompt = "Enter Phone No";
-            this.calcEdit6.Size = new System.Drawing.Size(114, 40);
+            this.calcEdit6.Size = new System.Drawing.Size(114, 44);
             this.calcEdit6.TabIndex = 88;
             // 
             // labelControl17
@@ -387,7 +387,7 @@
             this.comboBoxEdit1.Name = "comboBoxEdit1";
             this.comboBoxEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.comboBoxEdit1.Size = new System.Drawing.Size(114, 40);
+            this.comboBoxEdit1.Size = new System.Drawing.Size(114, 44);
             this.comboBoxEdit1.TabIndex = 90;
             // 
             // textEdit4
@@ -395,7 +395,7 @@
             this.textEdit4.Location = new System.Drawing.Point(113, 422);
             this.textEdit4.Name = "textEdit4";
             this.textEdit4.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit4.Size = new System.Drawing.Size(301, 40);
+            this.textEdit4.Size = new System.Drawing.Size(301, 44);
             this.textEdit4.TabIndex = 92;
             // 
             // labelControl18
@@ -411,7 +411,7 @@
             this.textEdit5.Location = new System.Drawing.Point(113, 534);
             this.textEdit5.Name = "textEdit5";
             this.textEdit5.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit5.Size = new System.Drawing.Size(301, 40);
+            this.textEdit5.Size = new System.Drawing.Size(301, 44);
             this.textEdit5.TabIndex = 94;
             // 
             // labelControl19
@@ -435,7 +435,6 @@
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -453,7 +452,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(1011, 78);
             this.windowsUIButtonPanel1.TabIndex = 96;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // groupControl1
             // 
@@ -493,7 +491,7 @@
             this.textEdit10.Location = new System.Drawing.Point(123, 300);
             this.textEdit10.Name = "textEdit10";
             this.textEdit10.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit10.Size = new System.Drawing.Size(262, 40);
+            this.textEdit10.Size = new System.Drawing.Size(262, 44);
             this.textEdit10.TabIndex = 107;
             // 
             // labelControl25
@@ -509,7 +507,7 @@
             this.textEdit9.Location = new System.Drawing.Point(123, 254);
             this.textEdit9.Name = "textEdit9";
             this.textEdit9.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit9.Size = new System.Drawing.Size(262, 40);
+            this.textEdit9.Size = new System.Drawing.Size(262, 44);
             this.textEdit9.TabIndex = 105;
             // 
             // labelControl24
@@ -533,7 +531,7 @@
             this.textEdit8.Location = new System.Drawing.Point(123, 142);
             this.textEdit8.Name = "textEdit8";
             this.textEdit8.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit8.Size = new System.Drawing.Size(262, 40);
+            this.textEdit8.Size = new System.Drawing.Size(262, 44);
             this.textEdit8.TabIndex = 103;
             // 
             // memoEdit2
@@ -557,7 +555,7 @@
             this.textEdit7.Location = new System.Drawing.Point(123, 96);
             this.textEdit7.Name = "textEdit7";
             this.textEdit7.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit7.Size = new System.Drawing.Size(262, 40);
+            this.textEdit7.Size = new System.Drawing.Size(262, 44);
             this.textEdit7.TabIndex = 101;
             // 
             // labelControl21
@@ -573,7 +571,7 @@
             this.textEdit6.Location = new System.Drawing.Point(123, 50);
             this.textEdit6.Name = "textEdit6";
             this.textEdit6.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit6.Size = new System.Drawing.Size(262, 40);
+            this.textEdit6.Size = new System.Drawing.Size(262, 44);
             this.textEdit6.TabIndex = 99;
             // 
             // labelControl20

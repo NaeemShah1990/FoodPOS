@@ -81,7 +81,7 @@
             // 
             this.textEdit1.Location = new System.Drawing.Point(148, 5);
             this.textEdit1.Name = "textEdit1";
-            this.textEdit1.Size = new System.Drawing.Size(157, 40);
+            this.textEdit1.Size = new System.Drawing.Size(157, 44);
             this.textEdit1.TabIndex = 1;
             // 
             // dateEdit1
@@ -95,7 +95,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.dateEdit1.Properties.CalendarView = DevExpress.XtraEditors.Repository.CalendarView.TouchUI;
             this.dateEdit1.Properties.VistaDisplayMode = DevExpress.Utils.DefaultBoolean.False;
-            this.dateEdit1.Size = new System.Drawing.Size(368, 40);
+            this.dateEdit1.Size = new System.Drawing.Size(368, 44);
             this.dateEdit1.TabIndex = 3;
             // 
             // timeEdit1
@@ -106,7 +106,7 @@
             this.timeEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.timeEdit1.Properties.TimeEditStyle = DevExpress.XtraEditors.Repository.TimeEditStyle.TouchUI;
-            this.timeEdit1.Size = new System.Drawing.Size(368, 40);
+            this.timeEdit1.Size = new System.Drawing.Size(368, 44);
             this.timeEdit1.TabIndex = 4;
             // 
             // memoEdit1
@@ -132,7 +132,7 @@
             this.textEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton()});
             this.textEdit2.Properties.NullValuePrompt = "Select Customer";
-            this.textEdit2.Size = new System.Drawing.Size(368, 40);
+            this.textEdit2.Size = new System.Drawing.Size(368, 44);
             this.textEdit2.TabIndex = 7;
             // 
             // labelControl3
@@ -167,7 +167,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.lookUpEdit1.Properties.NullText = "";
             this.lookUpEdit1.Properties.NullValuePrompt = "Select Employee";
-            this.lookUpEdit1.Size = new System.Drawing.Size(368, 40);
+            this.lookUpEdit1.Size = new System.Drawing.Size(368, 44);
             this.lookUpEdit1.TabIndex = 13;
             // 
             // labelControl5
@@ -194,7 +194,7 @@
             this.timeEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.timeEdit2.Properties.TimeEditStyle = DevExpress.XtraEditors.Repository.TimeEditStyle.TouchUI;
-            this.timeEdit2.Size = new System.Drawing.Size(368, 40);
+            this.timeEdit2.Size = new System.Drawing.Size(368, 44);
             this.timeEdit2.TabIndex = 15;
             // 
             // dgvProducts
@@ -224,7 +224,7 @@
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
             dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 12F);
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(241)))), ((int)(((byte)(241)))));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
             dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
             dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
@@ -307,7 +307,6 @@
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -325,7 +324,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(597, 70);
             this.windowsUIButtonPanel1.TabIndex = 168;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // Form_AddAppointment
             // 

@@ -74,7 +74,7 @@
             // 
             this.textEdit1.Location = new System.Drawing.Point(177, 2);
             this.textEdit1.Name = "textEdit1";
-            this.textEdit1.Size = new System.Drawing.Size(100, 40);
+            this.textEdit1.Size = new System.Drawing.Size(100, 44);
             this.textEdit1.TabIndex = 1;
             // 
             // buttonEdit1
@@ -83,7 +83,7 @@
             this.buttonEdit1.Name = "buttonEdit1";
             this.buttonEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton()});
-            this.buttonEdit1.Size = new System.Drawing.Size(246, 40);
+            this.buttonEdit1.Size = new System.Drawing.Size(246, 44);
             this.buttonEdit1.TabIndex = 2;
             // 
             // memoEdit1
@@ -104,14 +104,14 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.dateEdit1.Properties.CalendarView = DevExpress.XtraEditors.Repository.CalendarView.TouchUI;
             this.dateEdit1.Properties.VistaDisplayMode = DevExpress.Utils.DefaultBoolean.False;
-            this.dateEdit1.Size = new System.Drawing.Size(246, 40);
+            this.dateEdit1.Size = new System.Drawing.Size(246, 44);
             this.dateEdit1.TabIndex = 4;
             // 
             // textEdit2
             // 
             this.textEdit2.Location = new System.Drawing.Point(177, 94);
             this.textEdit2.Name = "textEdit2";
-            this.textEdit2.Size = new System.Drawing.Size(246, 40);
+            this.textEdit2.Size = new System.Drawing.Size(246, 44);
             this.textEdit2.TabIndex = 8;
             // 
             // labelControl2
@@ -126,7 +126,7 @@
             // 
             this.textEdit3.Location = new System.Drawing.Point(323, 2);
             this.textEdit3.Name = "textEdit3";
-            this.textEdit3.Size = new System.Drawing.Size(100, 40);
+            this.textEdit3.Size = new System.Drawing.Size(100, 44);
             this.textEdit3.TabIndex = 9;
             this.textEdit3.Visible = false;
             // 
@@ -150,7 +150,7 @@
             // 
             this.textEdit4.Location = new System.Drawing.Point(177, 140);
             this.textEdit4.Name = "textEdit4";
-            this.textEdit4.Size = new System.Drawing.Size(246, 40);
+            this.textEdit4.Size = new System.Drawing.Size(246, 44);
             this.textEdit4.TabIndex = 11;
             // 
             // labelControl5
@@ -183,7 +183,7 @@
             this.lookUpEdit1.Name = "lookUpEdit1";
             this.lookUpEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.lookUpEdit1.Size = new System.Drawing.Size(246, 40);
+            this.lookUpEdit1.Size = new System.Drawing.Size(246, 44);
             this.lookUpEdit1.TabIndex = 16;
             // 
             // labelControl8
@@ -198,12 +198,11 @@
             // 
             this.textEdit5.Location = new System.Drawing.Point(177, 370);
             this.textEdit5.Name = "textEdit5";
-            this.textEdit5.Size = new System.Drawing.Size(246, 40);
+            this.textEdit5.Size = new System.Drawing.Size(246, 44);
             this.textEdit5.TabIndex = 17;
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -221,7 +220,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(700, 78);
             this.windowsUIButtonPanel1.TabIndex = 19;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // pictureEdit1
             // 

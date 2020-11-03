@@ -74,7 +74,6 @@
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -92,7 +91,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(415, 70);
             this.windowsUIButtonPanel1.TabIndex = 72;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // pictureEdit1
             // 
@@ -123,7 +121,7 @@
             this.calcEdit2.Name = "calcEdit2";
             this.calcEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.calcEdit2.Size = new System.Drawing.Size(125, 40);
+            this.calcEdit2.Size = new System.Drawing.Size(125, 44);
             this.calcEdit2.TabIndex = 70;
             // 
             // labelControl3
@@ -140,7 +138,7 @@
             this.calcEdit1.Name = "calcEdit1";
             this.calcEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.calcEdit1.Size = new System.Drawing.Size(125, 40);
+            this.calcEdit1.Size = new System.Drawing.Size(125, 44);
             this.calcEdit1.TabIndex = 68;
             // 
             // labelControl2
@@ -159,7 +157,7 @@
             this.colorEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.colorEdit1.Properties.ShowCustomColors = false;
-            this.colorEdit1.Size = new System.Drawing.Size(231, 40);
+            this.colorEdit1.Size = new System.Drawing.Size(231, 44);
             this.colorEdit1.TabIndex = 66;
             // 
             // labelControl1

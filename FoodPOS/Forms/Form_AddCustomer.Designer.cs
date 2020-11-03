@@ -87,7 +87,7 @@
             this.textEdit1.Location = new System.Drawing.Point(144, 16);
             this.textEdit1.Name = "textEdit1";
             this.textEdit1.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit1.Size = new System.Drawing.Size(263, 40);
+            this.textEdit1.Size = new System.Drawing.Size(263, 44);
             this.textEdit1.TabIndex = 1;
             // 
             // memoEdit1
@@ -105,7 +105,7 @@
             this.buttonEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton()});
             this.buttonEdit1.Properties.NullValuePrompt = "Enter Barcode";
-            this.buttonEdit1.Size = new System.Drawing.Size(263, 40);
+            this.buttonEdit1.Size = new System.Drawing.Size(263, 44);
             this.buttonEdit1.TabIndex = 3;
             // 
             // checkEdit1
@@ -124,7 +124,7 @@
             this.textEdit2.Location = new System.Drawing.Point(144, 62);
             this.textEdit2.Name = "textEdit2";
             this.textEdit2.Properties.NullValuePrompt = "Enter Name";
-            this.textEdit2.Size = new System.Drawing.Size(263, 40);
+            this.textEdit2.Size = new System.Drawing.Size(263, 44);
             this.textEdit2.TabIndex = 41;
             // 
             // labelControl2
@@ -156,7 +156,7 @@
             this.textEdit3.Location = new System.Drawing.Point(144, 256);
             this.textEdit3.Name = "textEdit3";
             this.textEdit3.Properties.NullValuePrompt = "Enter Email";
-            this.textEdit3.Size = new System.Drawing.Size(263, 40);
+            this.textEdit3.Size = new System.Drawing.Size(263, 44);
             this.textEdit3.TabIndex = 45;
             // 
             // labelControl5
@@ -174,7 +174,7 @@
             this.textEdit4.Properties.Mask.EditMask = "f";
             this.textEdit4.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric;
             this.textEdit4.Properties.NullValuePrompt = "Limit";
-            this.textEdit4.Size = new System.Drawing.Size(129, 40);
+            this.textEdit4.Size = new System.Drawing.Size(129, 44);
             this.textEdit4.TabIndex = 47;
             // 
             // labelControl6
@@ -192,7 +192,7 @@
             this.textEdit5.Properties.Mask.EditMask = "f";
             this.textEdit5.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric;
             this.textEdit5.Properties.NullValuePrompt = "Balance";
-            this.textEdit5.Size = new System.Drawing.Size(129, 40);
+            this.textEdit5.Size = new System.Drawing.Size(129, 44);
             this.textEdit5.TabIndex = 49;
             // 
             // labelControl7
@@ -222,7 +222,7 @@
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
             this.dateEdit1.Properties.CalendarView = DevExpress.XtraEditors.Repository.CalendarView.TouchUI;
             this.dateEdit1.Properties.VistaDisplayMode = DevExpress.Utils.DefaultBoolean.False;
-            this.dateEdit1.Size = new System.Drawing.Size(189, 40);
+            this.dateEdit1.Size = new System.Drawing.Size(189, 44);
             this.dateEdit1.TabIndex = 50;
             // 
             // checkEdit2
@@ -262,7 +262,7 @@
             this.buttonEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search)});
             this.buttonEdit2.Properties.NullValuePrompt = "Enter Postcode";
-            this.buttonEdit2.Size = new System.Drawing.Size(189, 40);
+            this.buttonEdit2.Size = new System.Drawing.Size(189, 44);
             this.buttonEdit2.TabIndex = 54;
             // 
             // textEdit6
@@ -273,7 +273,7 @@
             this.textEdit6.Properties.Mask.EditMask = "f";
             this.textEdit6.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric;
             this.textEdit6.Properties.NullValuePrompt = "Delivery Charge";
-            this.textEdit6.Size = new System.Drawing.Size(129, 40);
+            this.textEdit6.Size = new System.Drawing.Size(129, 44);
             this.textEdit6.TabIndex = 57;
             // 
             // labelControl10
@@ -293,7 +293,7 @@
             this.textEdit7.Properties.Mask.EditMask = "f";
             this.textEdit7.Properties.Mask.MaskType = DevExpress.XtraEditors.Mask.MaskType.Numeric;
             this.textEdit7.Properties.NullValuePrompt = "Distance";
-            this.textEdit7.Size = new System.Drawing.Size(129, 40);
+            this.textEdit7.Size = new System.Drawing.Size(129, 44);
             this.textEdit7.TabIndex = 58;
             // 
             // textEdit8
@@ -301,13 +301,12 @@
             this.textEdit8.Location = new System.Drawing.Point(423, 12);
             this.textEdit8.Name = "textEdit8";
             this.textEdit8.Properties.NullValuePrompt = "Enter Phone No";
-            this.textEdit8.Size = new System.Drawing.Size(57, 40);
+            this.textEdit8.Size = new System.Drawing.Size(57, 44);
             this.textEdit8.TabIndex = 60;
             this.textEdit8.Visible = false;
             // 
             // windowsUIButtonPanel1
             // 
-            this.windowsUIButtonPanel1.AllowGlyphSkinning = false;
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(130)))), ((int)(((byte)(130)))), ((int)(((byte)(130)))));
             this.windowsUIButtonPanel1.AppearanceButton.Hovered.Options.UseBackColor = true;
@@ -325,7 +324,6 @@
             this.windowsUIButtonPanel1.Size = new System.Drawing.Size(529, 70);
             this.windowsUIButtonPanel1.TabIndex = 61;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             // 
             // Form_AddCustomer
             // 
