@@ -387,6 +387,12 @@
     <Compile Include="UserControls\Config_Email.Designer.cs">
       <DependentUpon>Config_Email.cs</DependentUpon>
     </Compile>
+    <Compile Include="UserControls\Config_POS.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Config_POS.Designer.cs">
+      <DependentUpon>Config_POS.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
@@ -556,6 +562,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="UserControls\Config_Email.resx">
       <DependentUpon>Config_Email.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Config_POS.resx">
+      <DependentUpon>Config_POS.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="App.config" />
     <None Include="Properties\Settings.settings">
