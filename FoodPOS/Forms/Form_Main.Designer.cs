@@ -95,8 +95,7 @@
             // 
             // tileItem1
             // 
-            this.tileItem1.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem1.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem1.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem1.AppearanceItem.Normal.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tileItem1.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileItem1.AppearanceItem.Normal.Options.UseFont = true;
@@ -113,8 +112,7 @@
             // 
             // tileItem2
             // 
-            this.tileItem2.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem2.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem2.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem2.AppearanceItem.Normal.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tileItem2.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileItem2.AppearanceItem.Normal.Options.UseFont = true;
@@ -131,8 +129,7 @@
             // 
             // tileItem3
             // 
-            this.tileItem3.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem3.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem3.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem3.AppearanceItem.Normal.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tileItem3.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileItem3.AppearanceItem.Normal.Options.UseFont = true;
@@ -150,8 +147,7 @@
             // 
             // tileItem4
             // 
-            this.tileItem4.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem4.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem4.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem4.AppearanceItem.Normal.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tileItem4.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileItem4.AppearanceItem.Normal.Options.UseFont = true;
@@ -180,8 +176,7 @@
             // 
             // tileItem5
             // 
-            this.tileItem5.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem5.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem5.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem5.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement5.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
             tileItemElement5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage4")));
@@ -197,8 +192,7 @@
             // 
             // tileItem6
             // 
-            this.tileItem6.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem6.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem6.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem6.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement6.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
             tileItemElement6.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage5")));
@@ -214,8 +208,7 @@
             // 
             // tileItem7
             // 
-            this.tileItem7.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem7.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem7.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem7.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement7.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
             tileItemElement7.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage6")));
@@ -230,8 +223,7 @@
             // 
             // tileItem8
             // 
-            this.tileItem8.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem8.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem8.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem8.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement8.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
             tileItemElement8.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage7")));
@@ -246,8 +238,7 @@
             // 
             // tileItem9
             // 
-            this.tileItem9.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem9.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem9.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem9.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement9.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
             tileItemElement9.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage8")));
@@ -262,8 +253,7 @@
             // 
             // tileItem10
             // 
-            this.tileItem10.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem10.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem10.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem10.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement10.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
             tileItemElement10.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage9")));
@@ -278,8 +268,7 @@
             // 
             // tileItem12
             // 
-            this.tileItem12.AppearanceItem.Normal.BackColor = System.Drawing.Color.Gray;
-            this.tileItem12.AppearanceItem.Normal.BackColor2 = System.Drawing.Color.Black;
+            this.tileItem12.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(166)))), ((int)(((byte)(145)))), ((int)(((byte)(110)))));
             this.tileItem12.AppearanceItem.Normal.Options.UseBackColor = true;
             tileItemElement11.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
             tileItemElement11.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage10")));

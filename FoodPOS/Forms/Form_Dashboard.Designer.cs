@@ -92,7 +92,7 @@
             this.panelControl4.Dock = System.Windows.Forms.DockStyle.Right;
             this.panelControl4.Location = new System.Drawing.Point(665, 0);
             this.panelControl4.Name = "panelControl4";
-            this.panelControl4.Size = new System.Drawing.Size(348, 724);
+            this.panelControl4.Size = new System.Drawing.Size(348, 714);
             this.panelControl4.TabIndex = 3;
             // 
             // panelControl2
@@ -113,7 +113,7 @@
             this.panelControl2.Controls.Add(this.simpleButton1);
             this.panelControl2.Controls.Add(this.buttonEdit1);
             this.panelControl2.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panelControl2.Location = new System.Drawing.Point(2, 498);
+            this.panelControl2.Location = new System.Drawing.Point(2, 488);
             this.panelControl2.Name = "panelControl2";
             this.panelControl2.Size = new System.Drawing.Size(344, 224);
             this.panelControl2.TabIndex = 5;
@@ -297,7 +297,7 @@
             this.buttonEdit1.Name = "buttonEdit1";
             this.buttonEdit1.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear)});
-            this.buttonEdit1.Size = new System.Drawing.Size(341, 40);
+            this.buttonEdit1.Size = new System.Drawing.Size(341, 44);
             this.buttonEdit1.TabIndex = 3;
             // 
             // treeList1
@@ -313,7 +313,7 @@
             this.treeList1.OptionsBehavior.PopulateServiceColumns = true;
             this.treeList1.OptionsView.ShowBandsMode = DevExpress.Utils.DefaultBoolean.False;
             this.treeList1.OptionsView.ShowIndicator = false;
-            this.treeList1.Size = new System.Drawing.Size(344, 720);
+            this.treeList1.Size = new System.Drawing.Size(344, 710);
             this.treeList1.TabIndex = 4;
             // 
             // treeListColumn1
@@ -349,7 +349,7 @@
             this.panelControl7.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelControl7.Location = new System.Drawing.Point(0, 0);
             this.panelControl7.Name = "panelControl7";
-            this.panelControl7.Size = new System.Drawing.Size(553, 724);
+            this.panelControl7.Size = new System.Drawing.Size(553, 714);
             this.panelControl7.TabIndex = 3;
             // 
             // flowLayoutPanel1
@@ -357,7 +357,7 @@
             this.flowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.flowLayoutPanel1.Location = new System.Drawing.Point(2, 2);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(549, 720);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(549, 710);
             this.flowLayoutPanel1.TabIndex = 0;
             // 
             // panelControl8
@@ -366,7 +366,7 @@
             this.panelControl8.Dock = System.Windows.Forms.DockStyle.Right;
             this.panelControl8.Location = new System.Drawing.Point(553, 0);
             this.panelControl8.Name = "panelControl8";
-            this.panelControl8.Size = new System.Drawing.Size(112, 724);
+            this.panelControl8.Size = new System.Drawing.Size(112, 714);
             this.panelControl8.TabIndex = 3;
             // 
             // windowsUIButtonPanel1
@@ -405,17 +405,16 @@
             this.windowsUIButtonPanel1.Location = new System.Drawing.Point(2, 2);
             this.windowsUIButtonPanel1.Name = "windowsUIButtonPanel1";
             this.windowsUIButtonPanel1.Orientation = System.Windows.Forms.Orientation.Vertical;
-            this.windowsUIButtonPanel1.Size = new System.Drawing.Size(108, 720);
+            this.windowsUIButtonPanel1.Size = new System.Drawing.Size(108, 710);
             this.windowsUIButtonPanel1.TabIndex = 0;
             this.windowsUIButtonPanel1.Text = "windowsUIButtonPanel1";
-            this.windowsUIButtonPanel1.UseButtonBackgroundImages = false;
             this.windowsUIButtonPanel1.ButtonClick += new DevExpress.XtraBars.Docking2010.ButtonEventHandler(this.windowsUIButtonPanel1_ButtonClick);
             // 
             // Form_Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 21F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1013, 724);
+            this.ClientSize = new System.Drawing.Size(1013, 714);
             this.Controls.Add(this.panelControl7);
             this.Controls.Add(this.panelControl8);
             this.Controls.Add(this.panelControl4);
